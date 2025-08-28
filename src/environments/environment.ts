@@ -5,17 +5,26 @@
 export const environment = {
   production: false,
   keycloakConfig: {
-    realm: 'djaler',
-    'auth-server-url': 'https://auth.djaler.com/auth',
+    realm: 'soatech',
+    'auth-server-url': 'https://tech.soappro.mg:8443/auth',
     'ssl-required': 'external',
-    resource: 'mobile-app',
+    resource: 'soatech-mobile-application-id',
     'verify-token-audience': true,
-    credentials: {
-      secret: '7fb3861a-0863-46f2-bb03-81158f55e3d5'
-    },
     'use-resource-role-mappings': true,
     'confidential-port': 0
   }
+  // keycloakConfig: {
+  //   realm: 'soatech',
+  //   'auth-server-url': 'https://tech.soappro.mg:8443/auth',
+  //   'ssl-required': 'external',
+  //   resource: 'soatech-mobile-application-id',
+  //   'verify-token-audience': true,
+  //   credentials: {
+  //     secret: '7fb3861a-0863-46f2-bb03-81158f55e3d5'
+  //   },
+  //   'use-resource-role-mappings': true,
+  //   'confidential-port': 0
+  // }
 };
 
 /*
